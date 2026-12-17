@@ -1,0 +1,252 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/*Body*/
+body {
+    /*background: linear-gradient(135deg, #E2E8F0, #cbe0fc);*/
+    background: url("bg1.png") no-repeat top/cover;
+    color: #ffffff;
+    /*color: #0F172A;*/
+}
+
+/* Navbar */
+header {
+    background: #0F172A;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 50px;
+    height: 90px;
+    align-items: center;
+}
+
+span {
+    color: #f00;
+    font-family: Sui Generis Free;
+}
+
+header .logo {
+    font-family: Sui Generis Free;
+    font-size: 30px;
+    color: #ffffff;
+}
+
+header nav a {
+    color: #ffffff;
+    margin: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+#search {
+    background-color: #ffffff;
+    color: #161b29;
+    font-size: 17px;
+    text-align: left;
+    font-family: Arial, sans-serif;
+    border-radius: 8px;
+    border: none;
+    margin-right: 30px;
+    width: 650px;
+    height: 40px;
+}
+
+#search:hover {
+    border: 2px solid #fff;
+    background-color: #0F172A;
+    color: #fff;
+}
+
+header nav a:hover {
+    color: #ff516e;
+}
+
+
+/* Heading */
+
+.heading {
+    text-align: center;
+    background-color: #03060ea1;
+    padding: 55px 20px 30px;
+}
+
+.heading h1 {
+    font-size: 40px;
+}
+
+
+
+/* Filter */
+
+.filter {
+    max-width: 1100px;
+    margin: 20px auto 45px;
+    padding: 20px;
+    background: #0f172a8f;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    display: flex;
+    gap: 15px;
+}
+
+.filter select {
+    flex: 1;
+    padding: 13px;
+    border-radius: 7px;
+    border: 1px solid #475569;
+    background: #0F172A;
+    color: white;
+}
+
+.filter button {
+    width: 130px;
+    border: none;
+    border-radius: 7px;
+    background: #ffffff;
+    color: #0F172A;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+
+/* Cars */
+
+.cars {
+    max-width: 1150px;
+    margin: auto;
+    padding: 0 20px 70px;
+}
+
+.cars h2 {
+    font-size: 28px;
+    font-family: Sui Generis Free;
+    font-weight: lighter;
+    background-color: #0f172a98;
+    padding: 5px;
+
+    color: #fdfdfd;
+    margin-bottom: 25px;
+}
+
+.car-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+
+/* Car Card */
+
+.car-card {
+    background: #0c1322c4;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.car-card:hover {
+    transform: translateY(-5px);
+    border-color: #ffffff;
+}
+
+.car-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.car-info {
+    padding: 18px;
+}
+
+.car-info h3 {
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.car-info h4 {
+    color: #ffffff;
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.car-info p {
+    color: #cbd5e1;
+    font-size: 15px;
+    margin-bottom: 18px;
+}
+
+.car-info button {
+    width: 100%;
+    padding: 11px;
+    border: none;
+    border-radius: 6px;
+    background: #ffffff;
+    color: #0F172A;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+
+/* Footer */
+
+footer {
+    background: #0F172A;
+    color: white;
+    padding: 45px 60px 20px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1.5fr;
+    gap: 60px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.footer-logo {
+    font-family: Sui Generis Free;
+    font-size: 30px;
+    color: white;
+    margin-bottom: 15px;
+}
+
+.footer-about p,
+.footer-contact p {
+    color: #CBD5E1;
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+footer h3 {
+    font-size: 19px;
+    margin-bottom: 18px;
+}
+
+.footer-links a {
+    display: block;
+    color: #CBD5E1;
+    text-decoration: none;
+    margin-bottom: 10px;
+}
+
+.footer-links a:hover {
+    color: #ff516e;
+}
+
+.footer-bottom {
+    border-top: 1px solid #334155;
+    margin-top: 35px;
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    color: #CBD5E1;
+    font-size: 14px;
+}
